@@ -28,6 +28,7 @@ try:
     sleep(2)
    
     # add text
+    click("1796033167857.png")
     runScript("../platform/windows-typelikehuman", ARG_TEXT)
     sleep(1)
     
