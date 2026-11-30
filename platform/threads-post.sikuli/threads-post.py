@@ -15,18 +15,19 @@ try:
     
     # post
     click("threads-post-create-2.png")
-    
-    # add text
-    sleep(1)
-    runScript("../platform/windows-typelikehuman", ARG_TEXT)
-    
+        
     # upload picture
-    click("threads-post-upload.png")
+    click("1796035592511.png")
     sleep(1)
     
     # select picture
     runScript("firefox-file-upload-2", ARG_IMAGE)
     sleep(3)
+
+    # add text
+    type(Key.TAB, KEY_SHIFT)
+    sleep(1)
+    runScript("../platform/windows-typelikehuman", ARG_TEXT)
     
     # submit
     click("threads-post-confirm4.png")   
