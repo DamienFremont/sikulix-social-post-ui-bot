@@ -43,9 +43,7 @@ try:
     click("insta-post-submit.png")
     
     # SUCCESS
-    wait("insta-post-submit-confirm.png", 30)    
-    sleep(1)
-    wait("insta-post-submit-check.png", 30)
+    wait("insta-post-submit-check.png", 5)
 
 finally:
     runScript("../platform/windows-takescreenshot", "-instagram")
