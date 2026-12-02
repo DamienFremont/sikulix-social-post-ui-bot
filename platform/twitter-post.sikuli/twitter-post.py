@@ -16,7 +16,7 @@ try:
 
     # create
     click("tw-post-create-btn.png")
-    wait("twitter-post-text-area-2.png",5)
+    wait("1796034139807.png",5)
 
     # add pict
     sleep(2)    
@@ -28,8 +28,7 @@ try:
     sleep(3)
 
     # add text
-    wait("twitter-post-text-area-3.png",5)
-    click("twitter-post-text-area-3.png")
+    click("1796035119438.png")
     runScript("../platform/windows-typelikehuman", ARG_TEXT)
     sleep(1)
     type(Key.ENTER)
