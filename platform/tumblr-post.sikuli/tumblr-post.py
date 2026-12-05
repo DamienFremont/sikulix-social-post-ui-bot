@@ -1,12 +1,14 @@
 import sys.argv
 
-ARG_TEXT = "20220904_185838 #pet #cat #tabbycat #france @frimoussethecat (o.o)"
+ARG_TEXT = "TEST #test"
 ARG_IMAGE = "file:C:\Windows\Web\Wallpaper\Windows\img0.jpg"
+SKIP_CONFIRMED = False
 
 # parameters
 if len(sys.argv) > 1:
     ARG_TEXT = sys.argv[1]
     ARG_IMAGE = sys.argv[2]
+    SKIP_CONFIRMED = False
 
 try:
     
@@ -39,14 +41,14 @@ try:
     
     # select picture
     runScript("firefox-file-upload-2", ARG_IMAGE)
-    sleep(1)
+    sleep(3)
     
     # uploaded
-    wait("tumblr-post-submit-2.png", 30)
+    wait("1796478724364.png", 30)
     
     
     # submit
-    click("tumblr-post-submit-2.png")
+    click("1796478724364.png")
     
     #confirm without tags
     sleep(1)
