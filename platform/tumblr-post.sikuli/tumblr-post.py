@@ -45,17 +45,18 @@ try:
     
     # uploaded
     wait("1796478724364.png", 30)
-    
-    
-    # submit
-    click("1796478724364.png")
-    
-    #confirm without tags
-    sleep(1)
-    wait("tumblr-post-post-1.png", 3)
-    click("tumblr-post-post-1.png")
-    sleep(1)
+
+    if ( SKIP_CONFIRMED is False):
         
+        # submit
+        click("1796478724364.png")
+        
+        #confirm without tags
+        sleep(2)
+        wait("tumblr-post-post-1.png", 3)
+        click("tumblr-post-post-1.png")
+        sleep(1)
+
 finally:
     runScript("../platform/windows-fullscreen")    
     runScript("../platform/windows-takescreenshot", "-tumblr")
