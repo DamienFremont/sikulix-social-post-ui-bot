@@ -2,11 +2,13 @@ import sys.argv
 
 ARG_TEXT = "20230611_222051 #pet #cat #tabbycat #france @frimoussethecat (o.o)"
 ARG_IMAGE = "file:C:\Windows\Web\Wallpaper\Windows\img0.jpg"
+SKIP_CONFIRMED = True
 
 # parameters
 if len(sys.argv) > 1:
     ARG_TEXT = sys.argv[1]
     ARG_IMAGE = sys.argv[2]
+    SKIP_CONFIRMED = False
 
 try:
 
@@ -39,11 +41,13 @@ try:
     runScript("../platform/windows-typelikehuman", ARG_TEXT)
     sleep(1)
 
-    # submit
-    click("insta-post-submit.png")
-    
-    # SUCCESS
-    wait("insta-post-submit-check.png", 5)
+    if ( SKIP_CONFIRMED is False):
+
+        # submit
+        click("insta-post-submit.png")
+        
+        # SUCCESS
+        wait("insta-post-submit-check.png", 5)
 
 finally:
     runScript("../platform/windows-takescreenshot", "-instagram")

@@ -36,7 +36,9 @@ try:
     
     # submit
     wait("bluesky-post-confirm-yes.png", 30)
-    if ( SKIP_CONFIRMED is False): 
+    
+    if ( SKIP_CONFIRMED is False):
+        
         click("bluesky-post-confirm-yes-1.png")
         # success
         sleep(1)    

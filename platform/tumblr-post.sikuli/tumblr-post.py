@@ -2,7 +2,7 @@ import sys.argv
 
 ARG_TEXT = "TEST #test"
 ARG_IMAGE = "file:C:\Windows\Web\Wallpaper\Windows\img0.jpg"
-SKIP_CONFIRMED = False
+SKIP_CONFIRMED = True
 
 # parameters
 if len(sys.argv) > 1:
