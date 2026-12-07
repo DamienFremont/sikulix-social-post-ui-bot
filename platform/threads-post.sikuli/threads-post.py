@@ -28,9 +28,10 @@ try:
     type(Key.TAB, KEY_SHIFT)
     sleep(1)
     runScript("../platform/windows-typelikehuman", ARG_TEXT)
+    sleep(1)
     
     # submit
-    click("threads-post-confirm4.png")   
+    click("1796641293119.png")   
 
 finally:
     runScript("../platform/windows-takescreenshot", "-threads")
